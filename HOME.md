@@ -1,4 +1,4 @@
-**Welcome to the Sports Betting Bot wiki!**
+**Welcome to the Sports Betting Bot Wiki!**
 
 **ABOUT:** Learn more about the Sports Betting Bot. 
 
