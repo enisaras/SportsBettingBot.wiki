@@ -1,7 +1,7 @@
-Welcome to the SportsBettingBot wiki!
+Welcome to the Sports Betting Bot wiki!
 
-Visit the ABOUT page to learn more about the Sports Betting Bot. 
+ABOUT: Learn more about the Sports Betting Bot. 
 
-Visit the INSTALLATION page to learn more about installing the basic software to begin your contribution. 
+INSTALLATION: Instructions on installing the basic software to begin your contribution. 
 
-Vist the CONTRIBUTORS page to view the current and past contributors. 
+CONTRIBUTORS: List of the current and past contributors. 
